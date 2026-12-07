@@ -1,0 +1,20 @@
+{
+  "name": "apimatic_core_interfaces",
+  "package": "apimatic-core-interfaces",
+  "version": "1.0.0",
+  "title": "مكتبة apimatic_core_interfaces — مكتبة apimatic_core_interfaces للغة APL للغة APL",
+  "description": "مكتبة apimatic_core_interfaces للغة APL. كلمات عربية للغة APL تلف حزمة apimatic_core_interfaces.",
+  "entry": "apimatic_core_interfaces_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "apimatic-core-interfaces"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "apimatic_core_interfaces"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-apimatic_core_interfaces"
+}
